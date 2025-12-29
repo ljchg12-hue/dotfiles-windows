@@ -91,11 +91,39 @@ dotfiles-windows/
 
 MCP config is created at `%USERPROFILE%\.mcp.json`
 
-Default servers:
+**Total: 16 MCP Servers**
+
+#### Core Servers (4)
 - **filesystem**: Access to `%USERPROFILE%\projects` and home directory
-- **github**: GitHub integration (requires GITHUB_TOKEN)
+- **github**: GitHub integration (requires `GITHUB_TOKEN`)
 - **basic-memory**: Memory management
 - **git**: Git operations
+
+#### Web Automation (2)
+- **puppeteer**: Headless Chrome automation
+- **playwright**: E2E testing with multiple browsers
+
+#### Database (2)
+- **postgres**: PostgreSQL database (requires PostgreSQL installed)
+- **sqlite**: SQLite database (`${HOME}/data`)
+
+#### Productivity (5)
+- **sequential-thinking**: Enhanced reasoning and planning
+- **fetch**: Web page fetching
+- **youtube-transcript**: YouTube video transcripts
+- **obsidian**: Note management (`${HOME}/Documents/Notes`)
+- **time**: Time and date utilities
+
+#### Communication (1)
+- **slack**: Slack workspace integration (requires `SLACK_BOT_TOKEN`, `SLACK_TEAM_ID`)
+
+#### Windows-Specific (1)
+- **everything**: Ultra-fast Windows file search (requires Everything installed)
+
+#### Docker Gateway (1)
+- **docker-gateway**: Access to 220+ on-demand MCP servers via Docker
+  - Servers only load when needed (context-saving!)
+  - Requires Docker Desktop running
 
 ### Environment Variables
 
