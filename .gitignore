@@ -1,0 +1,31 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Sensitive Files
+.env
+.credentials.json
+*.key
+*.pem
+
+# Local Settings
+*.local.json
+mcp.json
+!mcp.template.json
